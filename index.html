@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Single File App</title>
+    
+    <style>
+        body {
+            background-color: #f0f0f0;
+            text-align: center;
+            font-family: sans-serif;
+            padding-top: 50px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to My App</h1>
+    <button id="myButton">Click Me!</button>
+
+    <script>
+        document.getElementById('myButton').addEventListener('click', function() {
+            alert('Hello! This is working from a single file.');
+        });
+    </script>
+
+</body>
+</html>
